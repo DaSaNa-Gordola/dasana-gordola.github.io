@@ -10,7 +10,6 @@ lang: de
 Kontaktieren Sie uns über die folgende E-Mail-Adresse {% include email.html %}, oder auf:
 * [Booking.com](https://www.booking.com/hotel/ch/dasana.html)
 * [Airbnb](https://airbnb.com/h/dasana)
-* [Facebook](https://www.facebook.com/ch.dasana)
 
 # Ort
 
@@ -23,19 +22,20 @@ Svizzera
 # Eigenschaften
 
 * 2,5 Zimmer
-* Doppelbett und Schlafsofa. Ideal für 2 - 3 Leute
-* Babybett auf Anfrage
+* Doppelbett
+* Babybett (0-3 Jahre) auf Anfrage
 * Garten mit Grill vorhanden
 * Parkplatz
+* Klimaanlage
 
-**Prezzi indicativi**
+**Richtpreise**
 
 Die Endpreise sind auf den Online-Plattformen sichtbar (siehe [oben](#kontakt)).
 
-CHF 150.00 pro Nacht
-Endreinigung: CHF 120.00
-Aufenthaltsgebühren: CHF 3.25 pro Nacht pro Person sind inbegriffen
-Zahlungen Online, oder persönlich bei Ihrer Ankunft mit Kreditkarte oder Bargeld 
+* CHF 150.00 pro Nacht
+* Endreinigung: CHF 120.00
+* Aufenthaltsgebühren: CHF 3.25 pro Nacht pro Person sind inbegriffen
+* Zahlungen Online, mit Twint, oder persönlich bei Ihrer Ankunft mit Kreditkarte 
 
 # Regeln
 

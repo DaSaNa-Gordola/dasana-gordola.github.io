@@ -10,7 +10,6 @@ lang: it
 Siamo raggiungibili all'indirizzo Email {% include email.html %}, o sulle seguenti piattaforme:
 * [Booking.com](https://www.booking.com/hotel/ch/dasana.html)
 * [Airbnb](https://airbnb.com/h/dasana)
-* [Facebook](https://www.facebook.com/ch.dasana)
 
 # Indirizzo
 
@@ -23,10 +22,11 @@ Svizzera
 # Dettagli
 
 * 2.5 locali
-* letto doppio e divano letto, ideale per 2 - 3 persone
+* letto doppio
 * giardino con grill a disposizione
 * parcheggio a disposizione
-* lettino per bambini su richiesta
+* lettino per bambini (0-3 anni) su richiesta
+* aria condizionata
 
 **Prezzi indicativi**
 
@@ -35,7 +35,7 @@ I prezzi definitivi sono visibili sulle piattaforme online (vedi [sopra](#contat
 * CHF 150.00 a notte
 * Pulizia finale: CHF 120.00
 * Tasse di soggiorno: CHF 3.25 a notte per persona sono incluse
-* Pagamenti online, oppure di persona al tuo arrivo con carta di credito o contanti
+* Pagamenti online, con Twint, oppure di persona al tuo arrivo con carta di credito
 
 # Regolamento
 

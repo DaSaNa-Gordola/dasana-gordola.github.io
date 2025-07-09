@@ -10,7 +10,6 @@ lang: fr
 Veuillez nous contacter à l'adresse électronique suivante {% include email.html %}, ou sous:
 * [Booking.com](https://www.booking.com/hotel/ch/dasana.html)
 * [Airbnb](https://airbnb.com/h/dasana)
-* [Facebook](https://www.facebook.com/ch.dasana)
 
 # Adresse
 
@@ -23,10 +22,11 @@ Svizzera
 # Caractéristiques
 
 * 2,5 pièces
-* lit double et canapé-lit. Ideal pour 2 - 3 personnes
-* lit bébé sur demande
+* lit double
+* lit bébé sur demande (0-3 ans)
 * jardin avec grill disponible
 * Place de parking
+* climatisation
 
 **Prezzi indicativi**
 
@@ -35,7 +35,7 @@ Les prix définitifs sont visibles sur les plateformes en ligne (voir [ici](#con
 * CHF 150.00 par nuit
 * Nettoyage final de CHF 120.00
 * Frais de séjour de CHF 3.25 par nuit et par personne sont compris
-* Paiements en ligne, ou en personne à votre arrivée par carte de crédit ou en espèces
+* Paiements en ligne, avec Twint, ou en personne à votre arrivée par carte de crédit
 
 # Règles
 
