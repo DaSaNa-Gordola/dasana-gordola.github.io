@@ -8,8 +8,7 @@ lang: it
 {% include float.html left="/img/building.jpg" right="/img/bedroom.jpg" %}
 {% include float.html left="/img/table_outside.jpg" right="/img/table_inside.jpg" %}
 {% include float.html left="/img/bathroom_1.jpg" right="/img/garden.jpg" left_caption="bagno e cucina completi e recentemente rinnovati" %}
-{% include float.html left="/img/living_room_tv.jpg" right="/img/entrance_out.jpg" %}
-{% include float.html left="/img/kitchen.jpg" %}
+{% include float.html left="/img/living_room_tv.jpg" right="/img/kitchen.jpg" %}
 {% include float.html left="/img/bedroom_mirror.jpg" right="/img/bed_1.jpg" %}
 {% include float.html left="/img/bathroom_all.jpg" right="/img/porch.jpg" %}
 {% include float.html left="/img/building_zoom_1.jpg" right="/img/entrance_in.jpg" %}
