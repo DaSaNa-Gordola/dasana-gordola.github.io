@@ -42,4 +42,3 @@ Les prix définitifs sont visibles sur les plateformes en ligne (voir [ici](#con
 * Appartement non-fumeur
 * Respect de la paix nocturne
 * Les animaux ne sont pas admis
-* Durée minimale: 3 nuits

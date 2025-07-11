@@ -42,4 +42,3 @@ I prezzi definitivi sono visibili sulle piattaforme online (vedi [sopra](#contat
 * Appartamento non fumatori
 * Rispetto della quiete notturna
 * Non sono ammessi animali
-* Durata minima: 3 notti (generalmente)

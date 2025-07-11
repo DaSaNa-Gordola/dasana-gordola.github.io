@@ -42,4 +42,3 @@ Die Endpreise sind auf den Online-Plattformen sichtbar (siehe [oben](#kontakt)).
 * Nichtraucher Wohnung
 * Respekt der Nachtruhe
 * Tiere sind nicht erlaubt
-* Mindestdauer: 3 Nächte
