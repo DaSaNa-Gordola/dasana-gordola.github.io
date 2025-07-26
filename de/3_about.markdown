@@ -42,3 +42,4 @@ Die Endpreise sind auf den Online-Plattformen sichtbar (siehe [oben](#kontakt)).
 * Nichtraucher Wohnung
 * Respekt der Nachtruhe
 * Tiere sind nicht erlaubt
+* Check-out bis 10 Uhr, Check-in ab 16 Uhr

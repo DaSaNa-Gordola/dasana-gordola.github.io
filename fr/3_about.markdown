@@ -42,3 +42,4 @@ Les prix définitifs sont visibles sur les plateformes en ligne (voir [ici](#con
 * Appartement non-fumeur
 * Respect de la paix nocturne
 * Les animaux ne sont pas admis
+* Check-out jusqu'à 10 heures, check-in à partir de 16 heures

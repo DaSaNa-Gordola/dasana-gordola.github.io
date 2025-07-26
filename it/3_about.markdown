@@ -42,3 +42,4 @@ I prezzi definitivi sono visibili sulle piattaforme online (vedi [sopra](#contat
 * Appartamento non fumatori
 * Rispetto della quiete notturna
 * Non sono ammessi animali
+* Check-out fino alle 10:00, check-in dalle 16:00

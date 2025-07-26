@@ -42,3 +42,4 @@ The definitive prices are visible on the online platforms (see [above](#contacts
 * Non-smoking flat
 * Respect for night-time quiet
 * Pets are not allowed
+* Check-out until 10:00, check-in from 16:00
