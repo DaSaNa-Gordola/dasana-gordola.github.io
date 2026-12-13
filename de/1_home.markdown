@@ -1,21 +1,19 @@
 ---
 layout: page
-title: Home
+short_title: Home
 permalink: /de/home/
 lang: de
+title: Ferienwohnung in Gordola im Tessin
+description: Ruhige Ferienwohnung im Erdgeschoss in Gordola im Tessin mit Garten, Grill, Klimaanlage und Parkplatz. Öffentliche Verkehrsmittel sind in der Nähe.
 ---
 
-{% comment %}
-2.5 Wohnung in Gordola, Tessin
-{% endcomment %}
+Ruhige 2,5-Zimmer-Wohnung in Gordola mit Garten und Grill.
 
-2.5-Zimmer-Wohnung in Gordola, ruhige Lage, Garten und Grill vorhanden.
+![Wohnzimmer mit Ecksofa gegenüber dem Fernseher](/img/living_room_all.jpg)
 
-![img](/img/living_room_all.jpg)
+Die 65 m² grosse Ferienwohnung DaSaNa wurde im Frühjahr 2021 renoviert und liegt im Erdgeschoss eines Zweifamilienhauses. Sie verfügt über ein Schlafzimmer mit Doppelbett, ein Wohnzimmer, eine moderne, gut ausgestattete Küche und ein Bad mit Dusche und WC. Ein Babybett ist auf Anfrage erhältlich. Garten, Grill, Parkplatz und Klimaanlage stehen zur Verfügung. Öffentliche Verkehrsmittel erreichen Sie in wenigen Minuten.
 
-DaSaNa Wohnung renoviert im Frühjahr 2021 von 2.5 Zimmern von 65 Qm im Erdgeschoss einer Doppelwohnungshaus in einer ruhigen Lage, bestehend aus einem Schlafzimmer mit Doppelbett, Wohnzimmer, moderne und ausgestattete Küche, WC-Dusche. Babybett auf Anfrage erhältlich. Garten, Grill, Parkplatz und Klimaanlage vorhanden. Die öffentlichen Verkehrsmittel sind in wenigen Minuten zu erreichen.
-
-![img](/img/bed_2.jpg){: .column}
-![img](/img/building.jpg){: .column}
-![img](/img/kitchen_all.jpg){: .column}
-![img](/img/kitchen.jpg){: .column}
+![Doppelbett mit zwei Nachttischlampen](/img/bed_2.jpg){: .column}
+![Zweistöckiges Haus vom Garten aus gesehen](/img/building.jpg){: .column}
+![Küche mit Esstisch am Fenster](/img/kitchen_all.jpg){: .column}
+![Einbauküche mit Kochfeld, Backofen und Wasserkocher](/img/kitchen.jpg){: .column}

@@ -1,45 +1,49 @@
 ---
 layout: page
-title: Info
+short_title: Info
 permalink: /fr/about/
 lang: fr
+title: Tarifs et informations pratiques pour votre séjour à Gordola
+description: Consultez les tarifs indicatifs, les frais de ménage, les horaires d’arrivée, le règlement et les liens de réservation de l’appartement DaSaNa à Gordola.
+map_title: Plan d’accès à DaSaNa, Via Sassalto 1 à Gordola
 ---
 
-# Contact
+## Contact
 
-Veuillez nous contacter à l'adresse électronique suivante {% include email.html %}, ou sous:
+Écrivez-nous à {% include email.html %} ou contactez-nous sur l’une des deux plateformes de réservation.
+
 * [Booking.com](https://www.booking.com/hotel/ch/dasana.html)
 * [Airbnb](https://airbnb.com/h/dasana)
 
-# Adresse
+## Adresse
 
 Via Sassalto 1<br>
 6596 Gordola<br>
-Svizzera
+Suisse
 
 {% include google_maps.html %}
 
-# Caractéristiques
+## Équipements
 
 * 2,5 pièces
-* lit double
-* lit bébé sur demande (0-3 ans)
-* jardin avec grill disponible
+* Lit double
+* Lit bébé sur demande pour les enfants de 0 à 3 ans
+* Jardin avec barbecue
 * Place de parking
-* climatisation
+* Climatisation
 
-**Prezzi indicativi**
+## Tarifs indicatifs
 
-Les prix définitifs sont visibles sur les plateformes en ligne (voir [ici](#contact)).
+Consultez les [plateformes de réservation](#contact) pour connaître les tarifs définitifs.
 
 * CHF 150.00 par nuit
-* Nettoyage final de CHF 120.00
-* Frais de séjour de CHF 3.25 par nuit et par personne sont compris
-* Paiements en ligne, avec Twint, ou en personne à votre arrivée par carte de crédit
+* Frais de ménage de CHF 120.00 en fin de séjour
+* Taxe de séjour de CHF 3.25 par personne et par nuit incluse
+* Paiement en ligne, par TWINT ou par carte de crédit à l’arrivée
 
-# Règles
+## Règlement intérieur
 
 * Appartement non-fumeur
-* Respect de la paix nocturne
+* Merci de respecter le calme nocturne
 * Les animaux ne sont pas admis
-* Check-out jusqu'à 10 heures, check-in à partir de 16 heures
+* Arrivée à partir de 16 h et départ au plus tard à 10 h

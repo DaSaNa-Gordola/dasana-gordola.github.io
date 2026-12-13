@@ -20,3 +20,17 @@
 figure {
     margin: 0px;
 }
+
+/* Keep small footer text and links legible on the theme's light background. */
+.footer-col-wrapper {
+    color: #666;
+}
+
+.post-content a:link,
+.site-footer a:link {
+    color: #155fa6;
+}
+
+.post-content a {
+    text-decoration: underline;
+}
