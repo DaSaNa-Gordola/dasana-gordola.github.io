@@ -1,21 +1,19 @@
 ---
 layout: page
-title: Home
+short_title: Home
 permalink: /en/home/
 lang: en
+title: Holiday apartment in Gordola, Ticino
+description: Stay in a quiet ground-floor apartment in Gordola, Ticino, with a garden, barbecue, air conditioning and parking near public transport.
 ---
 
-{% comment %}
-2.5 Apartment in Gordola, Ticino
-{% endcomment %}
+A quiet 2.5-room apartment in Gordola with a garden and barbecue.
 
-2.5 rooms apartment in Gordola, quiet area, garden and grill available.
+![Living room with a corner sofa facing the TV](/img/living_room_all.jpg)
 
-![img](/img/living_room_all.jpg)
+Renovated in spring 2021, the 65 m² DaSaNa apartment is on the ground floor of a house with two flats. It has a bedroom with a double bed, a living room, a modern, fully equipped kitchen and a bathroom with a shower and toilet. A cot is available on request. Guests have access to a garden, a barbecue, parking and air conditioning. Public transport is just a few minutes away.
 
-DaSaNa flat renovated in spring 2021, 2.5 rooms, 65 sqm, on the ground floor of a two-flat house in a quiet area, consisting of a bedroom with double bed, living room, modern and equipped kitchen, toilet and shower. Baby bed available on request. Garden, grill, parking place and air conditioning available. Public transport can be reached in a few minutes.
-
-![img](/img/bed_2.jpg){: .column}
-![img](/img/building.jpg){: .column}
-![img](/img/kitchen_all.jpg){: .column}
-![img](/img/kitchen.jpg){: .column}
+![Double bed with two bedside lamps](/img/bed_2.jpg){: .column}
+![Two-storey house seen from the garden](/img/building.jpg){: .column}
+![Kitchen with a dining table by the window](/img/kitchen_all.jpg){: .column}
+![Fitted kitchen with a hob, oven and kettle](/img/kitchen.jpg){: .column}

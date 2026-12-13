@@ -1,45 +1,50 @@
 ---
 layout: page
-title: Info
+short_title: Info
 permalink: /en/about/
 lang: en
+title: Rates and practical information for your stay in Gordola
+description: Find indicative rates, cleaning fees, check-in times, house rules and booking links for the DaSaNa holiday apartment in Gordola, Switzerland.
+map_title: Map showing DaSaNa at Via Sassalto 1, Gordola
 ---
 
-# Contacts
+## Contact
+{: #contacts}
 
-Contact us using the following e-mail address {% include email.html %}, or on:
+Email us at {% include email.html %} or contact us through either booking platform.
+
 * [Booking.com](https://www.booking.com/hotel/ch/dasana.html)
 * [Airbnb](https://airbnb.com/h/dasana)
 
-# Address
+## Address
 
 Via Sassalto 1<br>
 6596 Gordola<br>
-Svizzera
+Switzerland
 
 {% include google_maps.html %}
 
-# Features
+## Amenities
 
 * 2.5 rooms
-* a double bed
-* baby bed (0-3 years old) on request
-* garden with grill available
-* parking place
-* air conditioning
+* Double bed
+* Cot available on request for children aged 0–3
+* Garden with barbecue
+* Parking space
+* Air conditioning
 
-**Indicative prices**
+## Indicative rates
 
-The definitive prices are visible on the online platforms (see [above](#contacts)).
+See the [booking platforms](#contacts) for final prices.
 
 * CHF 150.00 per night
-* Final cleaning fee is CHF 120.00
-* Staying fees: CHF 3.25 per night for each person are included
-* Payments online, using Twint, or in-person at your arrival with Credit Card
+* Final cleaning fee of CHF 120.00
+* Tourist tax of CHF 3.25 per person per night included
+* Pay online, via TWINT or by credit card on arrival
 
-# Rules
+## House rules
 
-* Non-smoking flat
-* Respect for night-time quiet
-* Pets are not allowed
-* Check-out until 10:00, check-in from 16:00
+* No smoking in the apartment
+* Please keep noise to a minimum at night
+* No pets
+* Check-in from 16:00 and check-out by 10:00
