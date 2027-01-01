@@ -1,3 +1,16 @@
+<div class="rental-notice" lang="{{ page.lang | default: 'en' }}">
+    {%- case page.lang -%}
+    {%- when 'de' -%}
+        Die Vermietung der Ferienwohnung DaSaNa wurde dauerhaft eingestellt.
+    {%- when 'it' -%}
+        L’appartamento DaSaNa non verrà più affittato.
+    {%- when 'fr' -%}
+        L’appartement DaSaNa ne sera plus proposé à la location.
+    {%- else -%}
+        The DaSaNa apartment is permanently closed to bookings.
+    {%- endcase -%}
+</div>
+
 <header class="site-header" role="banner">
 
     <div class="wrapper">
