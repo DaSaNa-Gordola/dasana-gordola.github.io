@@ -1,3 +1,16 @@
+<div class="rental-notice" lang="{{ page.lang | default: 'en' }}">
+    {%- case page.lang -%}
+    {%- when 'de' -%}
+        Die Ferienwohnung DaSaNa ist nicht mehr verfügbar.
+    {%- when 'it' -%}
+        L’appartamento DaSaNa non è più disponibile.
+    {%- when 'fr' -%}
+        L’appartement DaSaNa n’est plus disponible.
+    {%- else -%}
+        The DaSaNa apartment is no longer available for rent.
+    {%- endcase -%}
+</div>
+
 <header class="site-header" role="banner">
 
     <div class="wrapper">

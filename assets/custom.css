@@ -34,3 +34,17 @@ figure {
 .post-content a {
     text-decoration: underline;
 }
+
+
+.rental-notice {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 0.85rem 1rem;
+    background: #803322;
+    color: #fff;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.5;
+    text-wrap: balance;
+}
